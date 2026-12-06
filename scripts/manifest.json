@@ -1,49 +1,49 @@
 {
   "formatVersion": 2,
-  "release": "2026.12.5.4",
+  "release": "2026.12.6.1",
   "scripts": {
     "territory": {
-      "file": "scripts/releases/2026.12.5.4/territory/index.js",
+      "file": "scripts/releases/2026.12.6.1/territory/index.js",
       "mode": "group"
     },
     "market": {
-      "file": "scripts/releases/2026.12.5.4/territory/index.js",
+      "file": "scripts/releases/2026.12.6.1/territory/index.js",
       "mode": "group"
     },
     "smithy": {
-      "file": "scripts/releases/2026.12.5.4/territory/index.js",
+      "file": "scripts/releases/2026.12.6.1/territory/index.js",
       "mode": "group"
     },
     "maid": {
-      "file": "scripts/releases/2026.12.5.4/castle/index.js",
+      "file": "scripts/releases/2026.12.6.1/castle/index.js",
       "mode": "group"
     },
     "codex": {
-      "file": "scripts/releases/2026.12.5.4/castle/index.js",
+      "file": "scripts/releases/2026.12.6.1/castle/index.js",
       "mode": "group"
     },
     "magic": {
-      "file": "scripts/releases/2026.12.5.4/castle/index.js",
+      "file": "scripts/releases/2026.12.6.1/castle/index.js",
       "mode": "group"
     },
     "gameplay": {
-      "file": "scripts/releases/2026.12.5.4/gameplay/index.js",
+      "file": "scripts/releases/2026.12.6.1/gameplay/index.js",
       "mode": "group"
     },
     "status": {
-      "file": "scripts/releases/2026.12.5.4/gameplay/index.js",
+      "file": "scripts/releases/2026.12.6.1/gameplay/index.js",
       "mode": "group"
     },
     "aurecia": {
-      "file": "scripts/releases/2026.12.5.4/events/index.js",
+      "file": "scripts/releases/2026.12.6.1/events/index.js",
       "mode": "group"
     },
     "expedition": {
-      "file": "scripts/releases/2026.12.5.4/events/index.js",
+      "file": "scripts/releases/2026.12.6.1/events/index.js",
       "mode": "group"
     },
     "treasures": {
-      "file": "scripts/releases/2026.12.5.4/treasures/index.js",
+      "file": "scripts/releases/2026.12.6.1/treasures/index.js",
       "mode": "direct"
     }
   }
