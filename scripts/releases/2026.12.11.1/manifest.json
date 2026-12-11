@@ -1,0 +1,54 @@
+{
+  "formatVersion": 2,
+  "release": "2026.12.11.1",
+  "scripts": {
+    "territory": {
+      "file": "scripts/releases/2026.12.11.1/territory/index.js",
+      "mode": "group"
+    },
+    "market": {
+      "file": "scripts/releases/2026.12.11.1/territory/index.js",
+      "mode": "group"
+    },
+    "smithy": {
+      "file": "scripts/releases/2026.12.11.1/territory/index.js",
+      "mode": "group"
+    },
+    "maid": {
+      "file": "scripts/releases/2026.12.11.1/castle/index.js",
+      "mode": "group"
+    },
+    "codex": {
+      "file": "scripts/releases/2026.12.11.1/castle/index.js",
+      "mode": "group"
+    },
+    "magic": {
+      "file": "scripts/releases/2026.12.11.1/castle/index.js",
+      "mode": "group"
+    },
+    "gameplay": {
+      "file": "scripts/releases/2026.12.11.1/gameplay/index.js",
+      "mode": "group"
+    },
+    "status": {
+      "file": "scripts/releases/2026.12.11.1/gameplay/index.js",
+      "mode": "group"
+    },
+    "aurecia": {
+      "file": "scripts/releases/2026.12.11.1/events/index.js",
+      "mode": "group"
+    },
+    "expedition": {
+      "file": "scripts/releases/2026.12.11.1/events/index.js",
+      "mode": "group"
+    },
+    "treasures": {
+      "file": "scripts/releases/2026.12.11.1/treasures/index.js",
+      "mode": "direct"
+    },
+    "magic-shop": {
+      "file": "scripts/releases/2026.12.11.1/magic-shop/index.js",
+      "mode": "direct"
+    }
+  }
+}
