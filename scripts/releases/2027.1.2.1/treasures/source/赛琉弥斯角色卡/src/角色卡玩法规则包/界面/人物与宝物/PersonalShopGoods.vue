@@ -1,0 +1,8 @@
+<script setup lang="ts">
+import {ref} from 'vue';import {personRuntime,type PersonalRow} from '../../../../util/shop-personal';
+const props=defineProps<{scope:string;items:PersonalRow[]}>(),emit=defineEmits<{done:[message:string]}>();const pick=ref<Record<string,string>>({}),busy=ref(false);
+function selected(r:PersonalRow){return r.choices.find(a=>JSON.stringify(a)===pick.value[r.uid]);}
+async function use(r:PersonalRow){const a=selected(r);if(!a||busy.value)return;busy.value=true;const scope=props.scope;try{const api=personRuntime(document);if(!api)throw Error('人物记录暂不可用。');await api.use(scope,r.uid,r.seq,a);delete pick.value[r.uid];if(props.scope===scope)emit('done','操作已保存。');}catch(e){if(props.scope===scope)emit('done',e instanceof Error?e.message:'操作未提交。');}finally{busy.value=false;}}
+</script>
+<template><details v-for="r in items" :key="r.uid"><summary>{{r.name}} · 第 {{r.week+1}} 周</summary><p>{{r.summary}}</p><template v-if="r.choices.length"><label>用法与对象 <select v-model="pick[r.uid]" :disabled="busy"><option :value="undefined" disabled>选择操作，核对后确认</option><option v-for="a in r.choices" :key="JSON.stringify(a)" :value="JSON.stringify(a)">{{a.text}}</option></select></label><p v-if="selected(r)">{{selected(r)?.text}}</p><button type="button" :disabled="busy||!selected(r)" @click="use(r)">确认操作</button></template><p v-else>当前没有可执行的操作。</p></details></template>
+<style scoped>details{border-top:1px solid #c1ad8d;padding:.55rem 0}summary{cursor:pointer}select,button{min-height:44px;max-width:100%;font:inherit}button{border:1px solid #99825e;border-radius:3px;background:#283e49;color:#fff6e4;padding:.4rem .9rem;cursor:pointer}button:disabled{opacity:.65;cursor:default}</style>
